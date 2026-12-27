@@ -5,7 +5,7 @@ Email Me 👉 ✉️ **minaahil07@gmail.com** For Collaboration/Project or Anyth
 
 
 - 🌱 **I’m currently learning:** Cyber Security, Linux, Networking etc.
-- ⚡ **Fun fact:** Interesting in Tech.
+- ⚡ **Fun fact:** Interested in Tech.
 
 
 ## 🌐 Socials:
